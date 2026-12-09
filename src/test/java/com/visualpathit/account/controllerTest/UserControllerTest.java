@@ -32,16 +32,16 @@ public class UserControllerTest {
 	private MockMvc mockMvc;
 	
 	@Before
-	public void setup(){
-		MockitoAnnotations.initMocks(this);
-		
-		/*InternalResourceViewResolver viewResolver = new InternalResourceViewResolver();
-        viewResolver.setPrefix("/WEB-INF/views/");
-        viewResolver.setSuffix(".jsp");
-		*/
-		mockMvc = MockMvcBuilders.standaloneSetup(controller)
-				  .setViewResolvers(new StandaloneMvcTestViewResolver()).build();
-	}
+	
+@Before
+public void setup() {
+    MockitoAnnotations.initMocks(this);
+
+    mockMvc = MockMvcBuilders.standaloneSetup(controller)
+            .setViewResolvers(new StandaloneMvcTestViewResolver())
+            .build();
+}
+
 	
 	@Test
 	public void registrationTestforHappyFlow() throws Exception{
